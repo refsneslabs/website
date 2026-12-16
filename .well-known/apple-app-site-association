@@ -1,5 +1,12 @@
 {
   "applinks": {
-    "details": []
+    "details": [
+      {
+        "appIDs": [],
+        "components": [
+          { "/": "/p/*", "comment": "QR labels for storage places" }
+        ]
+      }
+    ]
   }
 }
