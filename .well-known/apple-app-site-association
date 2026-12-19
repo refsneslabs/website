@@ -2,7 +2,7 @@
   "applinks": {
     "details": [
       {
-        "appIDs": [],
+        "appIDs": ["CYR7P89P55.com.refsneslabs.storage"],
         "components": [
           { "/": "/p/*", "comment": "QR labels for storage places" }
         ]
